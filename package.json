@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "jose": "^6.2.18",
+    "jose": "^6.3.0",
     "sharp": "0.35.5",
     "yaml": "2.9.1",
     "yauzl": "3.4.0",
